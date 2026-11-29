@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amandeep Singh – Marketing Operations Analyst</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f7fa;--panel:#fff;--ink:#17243a;--mut:#536174;--line:#d5dce6;--blue:#1769c2;--ok:#16794f;--bad:#b4540a;--okbg:#e4f4ec;--badbg:#fdf0e3;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1724;--panel:#172236;--ink:#e8eef7;--mut:#9fb0c6;--line:#2a3a54;--blue:#6db3ff;--ok:#5fd19a;--bad:#ffb069;--okbg:#14352a;--badbg:#3a2a16}}
+:root[data-theme="dark"]{--bg:#0f1724;--panel:#172236;--ink:#e8eef7;--mut:#9fb0c6;--line:#2a3a54;--blue:#6db3ff;--ok:#5fd19a;--bad:#ffb069;--okbg:#14352a;--badbg:#3a2a16}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Source Sans 3',system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:28px 20px 56px}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.12;margin:0}
+h1{font-size:clamp(34px,8vw,54px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:24px;font-weight:800;margin-bottom:8px}
+h3{font-size:18px;font-weight:600}
+p{margin:0 0 10px}
+.sub{color:var(--mut);font-size:19px;margin:8px 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:3px 12px;font-size:15px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.btn{font:600 16px 'Source Sans 3',system-ui,sans-serif;border-radius:8px;padding:11px 18px;border:1px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+:root[data-theme="dark"] .btn:not(.alt){color:#0f1724}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn:not(.alt){color:#0f1724}}
+.btn.alt{background:transparent;color:var(--blue)}
+.btn:focus-visible,.opt:focus-visible,input:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+a{color:var(--blue)}
+.console{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:22px 0}
+.bar{display:flex;justify-content:space-between;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line);font-size:14px;color:var(--mut)}
+.pad{padding:18px 16px}
+.read{display:flex;align-items:baseline;gap:10px;margin:0 0 14px;color:var(--mut);font-size:15px}
+.read b{font:800 34px 'Bricolage Grotesque',system-ui,sans-serif;color:var(--bad)}
+.read.ok b{color:var(--ok)}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--blue)}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}
+.opt.no{background:var(--badbg);border-color:var(--bad)}
+.opt:disabled{cursor:default}
+.note{margin:12px 0 0;padding:10px 12px;border-radius:8px;font-size:16px}
+.note.ok{background:var(--okbg)}.note.no{background:var(--badbg)}
+.sl{display:grid;grid-template-columns:110px 1fr 48px;gap:10px;align-items:center;margin:10px 0}
+.sl output{text-align:right;color:var(--mut)}
+input[type=range]{width:100%;accent-color:var(--blue)}
+.card{border-left:4px solid var(--blue);background:var(--panel);border-radius:0 10px 10px 0;padding:14px 16px;margin:14px 0}
+.card .meta{color:var(--mut);font-size:15px;margin-bottom:6px}
+.card ul,.res ul{margin:6px 0 0;padding-left:20px}
+.card li,.res li{margin:3px 0}
+.res{margin-top:36px;padding-top:6px}
+.res h2{border-bottom:1px solid var(--line);padding-bottom:6px;margin:26px 0 10px}
+.res .job{margin:14px 0}
+.res .job b{display:block}
+.res .m{color:var(--mut);font-size:15px}
+.unl{color:var(--mut);font-size:15px;margin:26px 0 0}
+@media (max-width:480px){.sl{grid-template-columns:86px 1fr 44px}}
+@media (prefers-reduced-motion:no-preference){.card{animation:in .35s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+.stage{min-height:200px;position:relative;margin:22px 0 8px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#101a2e;line-height:1.4}
+.stage canvas{display:block;width:100%;height:auto;touch-action:none;user-select:none;-webkit-user-select:none}
+.ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(14px,4vw,32px);background:rgba(10,18,34,.86);color:#e8eef7;overflow:auto}
+.ov h2{color:#fff;font-size:clamp(22px,5vw,32px);margin-bottom:6px}
+.ov p{max-width:46ch;margin-bottom:12px}
+.ov .btn:not(.alt){background:#4aa3ff!important;border-color:#4aa3ff!important;color:#0a1222!important}
+.ov .btn.alt{color:#9fd0ff!important;border-color:#9fd0ff!important}
+.ov .row{margin:6px 0 0}
+.jump{display:none;width:100%;padding:18px;font-size:20px;touch-action:none;user-select:none;-webkit-user-select:none}
+@media (pointer:coarse){.jump{display:block}}
+.hint{color:var(--mut);font-size:15px;margin:6px 0 0}
+#unl h3{margin:0 0 4px}
+#unl p{margin:0;font-size:16px}
+footer{border-top:1px solid var(--line);background:var(--panel)}
+footer .in{max-width:720px;margin:0 auto;padding:28px 20px calc(32px + env(safe-area-inset-bottom,0px))}
+footer h2{font-size:22px;margin-bottom:6px}
+footer p{margin:0 0 6px}
+footer .row{margin:14px 0}
+footer .small{color:var(--mut);font-size:15px;margin-top:14px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Amandeep Singh</h1>
+    <p class="sub">Marketing Operations Analyst · Delhi, India</p>
+    <ul class="chips"><li>Meta Ads &amp; Google Ads</li><li>GA4 &amp; Google Tag Manager</li><li>Shopify &amp; marketplaces</li><li>WhatsApp CRM</li></ul>
+    <div class="row">
+      <button class="btn" id="go">Play my career game</button>
+      <a class="btn alt" href="#resume" id="skip">Skip to resume</a>
+      <a class="btn alt" href="mailto:singh.aman1112000@gmail.com">Email me</a>
+    </div>
+  </header>
+  <div class="stage"><canvas id="cv" role="img" aria-label="Side-scrolling game: jump over problems and collect Amandeep’s skills"></canvas>
+    <div class="ov" id="ov"></div></div>
+  <button class="btn jump" id="jb">Jump</button>
+  <p class="hint" id="hint"></p>
+  <div id="unl"></div>
+  <section class="res" id="resume"></section>
+</main>
+<footer id="contact"><div class="in">
+  <h2>Let’s talk</h2>
+  <p>Pick a time that suits you and we’ll meet on Google Meet.</p>
+  <div class="row">
+    <a class="btn" href="https://calendar.app.google/iuehWHj4N68MuAxV6" target="_blank" rel="noopener">Book a Google Meet</a>
+    <a class="btn alt" href="mailto:singh.aman1112000@gmail.com">Email me</a>
+  </div>
+  <p>Email: <a href="mailto:singh.aman1112000@gmail.com">singh.aman1112000@gmail.com</a></p>
+  <p>Phone: <a href="tel:+917988074141">+91 79880-74141</a></p>
+  <p>LinkedIn: <a href="https://linkedin.com/in/sidhit/" target="_blank" rel="noopener">linkedin.com/in/sidhit</a></p>
+  <p>GitHub: <a href="https://github.com/aaman2" target="_blank" rel="noopener">github.com/aaman2</a></p>
+  <p>Location: Delhi, India</p>
+  <p class="small">Amandeep Singh · Marketing Operations Analyst</p>
+</div></footer>
+<script>
+var $=function(s){return document.querySelector(s)};
+var JOBS=[
+ {t:'Menoveda – Marketing Operations Analyst',m:'Oct 2025 – Present',b:['Coordinate e-commerce operations across Shopify and marketplaces including Amazon India/USA, Walmart and Flipkart.','Monitor sales and campaign performance, advertising expenditure, attributed revenue and ROAS; prepare recurring performance reports.','Coordinate measurement implementations involving Meta Ads, Google Ads, GA4, Google Tag Manager, Meta Pixel and Conversions API (CAPI).','Support CRM and customer engagement workflows across WhatsApp, SMS and RCS, along with website integrations and automation.','Work with internal teams, agencies and vendors to resolve platform or workflow issues.']},
+ {t:'Einix Infotech Pvt. Ltd. – System Analyst',m:'Jan 2023 – May 2024 · Sirsa',b:['Analyzed application and system issues, documented findings and coordinated resolutions with development teams.','Supported data review, troubleshooting and database tasks using SQL-based systems.','Coordinated software releases and supported payment gateway, SMS and web application integrations.']},
+ {t:'Eteams – Software Developer Intern',m:'May 2024 – Jul 2024 · Noida',b:['Contributed to an AI-assisted recruitment platform covering resume parsing, job matching and candidate evaluation.','Worked with web data collection, OAuth 2.0 and MongoDB.']},
+ {t:'Einix Infotech Pvt. Ltd. – Technical Support Manager',m:'Mar 2022 – Jan 2023 · Sirsa',b:['Managed technical support, task allocation, issue escalation and team coordination.','Supported Google Play Console configurations, payment gateway and SMS integrations.']}
+];
+var SK=[['Marketing &amp; Analytics','Meta Ads, Google Ads, GA4, Google Tag Manager, Meta Pixel, CAPI, performance reporting'],['E-commerce','Shopify, Amazon Seller Central, Walmart Marketplace, Flipkart, Google Merchant Center'],['Development &amp; Databases','JavaScript, HTML, CSS, Tailwind CSS, Node.js, Python, Flask, MongoDB'],['Integrations &amp; Automation','REST APIs, OAuth 2.0, Webhooks, payment gateways, WhatsApp, SMS, RCS, CRM workflows'],['Tools','Google Apps Script, Excel, Git, GitHub, Figma, Canva, Render, Netlify']];
+var PR=[['ATS (Python, Flask, Google Generative AI)','Web app that evaluates resumes against job descriptions and finds matching and missing keywords.','https://ats-j8cg.onrender.com'],['Performance Dashboard (Apps Script, HTML, JavaScript)','Live dashboard that presents operational data in an accessible interface.',''],['SidhitTime (HTML, CSS, JavaScript)','Digital clock with real-time date, weekday and dark/light themes.','https://sidhittime.netlify.app/']];
+function res(){
+  var h='<h2>Resume</h2><h2 style="font-size:20px">Summary</h2><p>Marketing Operations and Technology professional with experience in system analysis, technical support, e-commerce operations and marketing technology. Combines technical expertise with business insight to improve marketing workflows and support data-driven decisions.</p><h2>Experience</h2>';
+  JOBS.forEach(function(j){h+='<div class="job"><b>'+j.t+'</b><span class="m">'+j.m+'</span><ul>'+j.b.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul></div>'});
+  h+='<h2>Skills</h2><ul>'+SK.map(function(s){return'<li><b>'+s[0]+':</b> '+s[1]+'</li>'}).join('')+'</ul><h2>Projects</h2><ul>'+PR.map(function(p){return'<li><b>'+p[0]+'.</b> '+p[1]+(p[2]?' <a href="'+p[2]+'" target="_blank" rel="noopener">Open</a>':'')+'</li>'}).join('')+'</ul>';
+  h+='<h2>Education</h2><ul><li>MCA, AI &amp; Machine Learning – Amity University Online, 2023–2025</li><li>B.Com – Chaudhary Devi Lal University, 2017–2020</li><li>Diploma in Computer Software – Hartron, 2020–2021</li></ul>';
+  h+='<h2>Certifications</h2><p>Google Fundamentals of Digital Marketing · Advanced Excel (Amity University) · TCS iON Scrum Management · TCS iON DataPlus Overview · Cloud Computing from A to Z (DevTown)</p>';
+  h+='<h2>Contact</h2><p><a href="mailto:singh.aman1112000@gmail.com">singh.aman1112000@gmail.com</a> · +91 79880-74141<br><a href="https://linkedin.com/in/sidhit/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaman2" target="_blank" rel="noopener">GitHub</a></p>';
+  $('#resume').innerHTML=h;
+}
+res();
+var cv=$('#cv'),cx=cv.getContext('2d'),W=720,H=380,G=310,S={run:0,lv:0,t:0,off:0,lives:3,got:0,obs:[],sk:[],fx:[],fl:[],ban:0},L=[],RAF,last,GOT={};
+var RM=matchMedia('(prefers-reduced-motion:reduce)').matches,TOUCH=matchMedia('(pointer:coarse)').matches;
+var LV=[{n:'Einix Infotech · Technical Support Manager',y:'2022',c:'#12263f',b:'Ticket'},{n:'Einix Infotech · System Analyst',y:'2023',c:'#1a2447',b:'SQL error'},{n:'Menoveda · Marketing Operations Analyst',y:'2025',c:'#0f2f4f',b:'Pixel off'}];
+var SKL=[[0,'Support','Managed day-to-day technical support, task allocation and issue escalation.'],[0,'Play Console','Supported Google Play Console configurations.'],[0,'Payments','Supported payment gateway and SMS integrations.'],
+[1,'SQL','Reviewed application data and handled database tasks using SQL-based systems.'],[1,'Releases','Coordinated software release activities.'],[1,'Analysis','Analyzed system issues and documented findings with development teams.'],
+[2,'Meta Ads','Monitors campaign performance, ad spend and ROAS.'],[2,'Google Ads','Coordinates measurement setups involving Google Ads.'],[2,'GA4 + GTM','Coordinates tracking with GA4, Tag Manager, Meta Pixel and CAPI.'],
+[2,'Shopify','Coordinates e-commerce operations on Shopify.'],[2,'Marketplaces','Works across Amazon India/USA, Walmart and Flipkart.'],[2,'WhatsApp CRM','Supports WhatsApp, SMS and RCS engagement workflows.']];
+$('#hint').textContent=TOUCH?'Tap the game or the Jump button. Tap twice in the air to double jump.':'Press Space or ↑ to jump. Hold for a higher jump, press again in the air to double jump.';
+function size(){var n=$('.stage').clientWidth<560,w=n?420:720,h=n?500:380;W=w;H=h;G=H-70;if(cv.width!=w||cv.height!=h){cv.width=w;cv.height=h}cv.style.aspectRatio=w+' / '+h}
+function jump(){if(!S.run)return;if(S.py>=G){S.vy=-700;S.j=1}else if(S.j<2){S.vy=-620;S.j=2}}
+function down(e){if(!S.run)return;e.preventDefault();jump();S.held=1}
+function up(){S.held=0}
+['pointerdown'].forEach(function(t){cv.addEventListener(t,down);$('#jb').addEventListener(t,down)});
+['pointerup','pointerleave','pointercancel'].forEach(function(t){cv.addEventListener(t,up);$('#jb').addEventListener(t,up)});
+addEventListener('keydown',function(e){if(S.run&&(e.code=='Space'||e.code=='ArrowUp'||e.code=='KeyW')){e.preventDefault();if(!e.repeat)jump();S.held=1}});
+addEventListener('keyup',function(e){if(e.code=='Space'||e.code=='ArrowUp'||e.code=='KeyW')up()});
+function pick(lv){for(var i=0;i<SKL.length;i++)if(SKL[i][0]==lv&&!GOT[i]&&!S.sk.some(function(k){return k.k==i}))return i;return -1}
+function burst(x,y,c){if(RM)return;for(var i=0;i<12;i++)S.fx.push({x:x,y:y,vx:(Math.random()-.5)*320,vy:(Math.random()-.9)*300,l:.6,c:c})}
+function collect(k){GOT[k]=1;S.got++;S.fl.push({x:98,y:S.py-50,l:1,t:'+ '+SKL[k][1]});
+  $('#unl').insertAdjacentHTML('afterbegin','<div class="card"><h3>'+SKL[k][1]+'</h3><div class="meta">'+LV[SKL[k][0]].n+'</div><p>'+SKL[k][2]+'</p></div>')}
+function fail(e){S.run=0;ov('<h2>Something went wrong</h2><p>'+String(e&&e.message||e)+'</p><div class="row"><button class="btn" id="st">Restart game</button><a class="btn alt" href="#resume">Read the full resume</a></div>');$('#st').onclick=start}
+function tick(ts){try{step(ts)}catch(e){fail(e)}}
+function step(ts){
+  if(!S.run)return;
+  if(last==null)last=ts;var dt=Math.max(0,Math.min(.033,(ts-last)/1000||0));last=ts;S.t+=dt;
+  var lv=Math.max(0,Math.min(2,Math.floor(S.t/21)||0));if(lv!=S.lv||S.ban==0&&S.t<.1){S.lv=lv;S.ban=2.4}
+  var sp=(300+lv*45)*(W<500?.85:1);S.off+=sp*dt;S.ban=Math.max(0,S.ban-dt);S.inv=Math.max(0,S.inv-dt);S.sh=Math.max(0,S.sh-dt);
+  S.vy+=(S.held&&S.vy<0?1500:2300)*dt;S.py+=S.vy*dt;if(S.py>=G){S.py=G;S.vy=0;S.j=0}
+  S.sp-=dt;
+  if(S.sp<=0&&S.t<60){S.sp=.95+Math.random()*.75;var o=Math.random()<.55,x=W+30;
+    if(o)S.obs.push({x:x,w:30,h:32+Math.random()*22});
+    var k=pick(lv);if(k>=0&&(!o||Math.random()<.7))S.sk.push({x:x+15,y:o?G-150:G-60-Math.random()*70,k:k})}
+  S.obs.forEach(function(o){o.x-=sp*dt});S.sk.forEach(function(k){k.x-=sp*dt});
+  S.obs=S.obs.filter(function(o){return o.x>-60});S.sk=S.sk.filter(function(k){return k.x>-60});
+  S.obs=S.obs.filter(function(o){
+    if(S.inv<=0&&o.x<112&&o.x+o.w>84&&S.py>G-o.h+2){S.lives--;S.inv=1.3;S.sh=RM?0:.25;S.vy=-380;burst(98,S.py-20,'#e0533d');return false}return true});
+  S.sk=S.sk.filter(function(k){var dx=k.x-98,dy=k.y-(S.py-19);if(dx*dx+dy*dy<37*37){collect(k.k);burst(k.x,k.y,'#ffc233');return false}return true});
+  S.fx.forEach(function(p){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=700*dt;p.l-=dt});S.fx=S.fx.filter(function(p){return p.l>0});
+  S.fl.forEach(function(f){f.y-=40*dt;f.l-=dt});S.fl=S.fl.filter(function(f){return f.l>0});
+  draw();
+  if(S.lives<=0)return end(0);
+  if(S.t>=63)return end(1);
+  RAF=requestAnimationFrame(tick);
+}
+function draw(){
+  var l=LV[S.lv]||LV[0],g=cx.createLinearGradient(0,0,0,H);g.addColorStop(0,l.c);g.addColorStop(1,'#0a1222');cx.fillStyle=g;cx.fillRect(0,0,W,H);
+  cx.save();if(S.sh>0)cx.translate((Math.random()-.5)*8,(Math.random()-.5)*8);
+  for(var q=0;q<2;q++){var w=q?46:70,o2=S.off*(q?.5:.2);cx.fillStyle=q?'rgba(74,163,255,.18)':'rgba(74,163,255,.09)';
+    for(var x=-(o2%w)-w,i=Math.floor(o2/w);x<W;x+=w,i++){var hh=30+Math.abs((i*7919+q*104729)%11)*(q?11:19);cx.fillRect(x,G-hh,w-6,hh)}}
+  cx.fillStyle='#0b1424';cx.fillRect(0,G,W,H-G);cx.fillStyle='#1d2f4d';for(var d=-(S.off%40);d<W;d+=40)cx.fillRect(d,G+14,20,3);
+  S.obs.forEach(function(o){cx.fillStyle='#e0533d';cx.fillRect(o.x,G-o.h,o.w,o.h);cx.fillStyle='#fff';cx.font='bold 18px sans-serif';cx.textAlign='center';cx.fillText('!',o.x+o.w/2,G-o.h/2+6);cx.font='12px sans-serif';cx.fillText(l.b,o.x+o.w/2,G-o.h-6)});
+  S.sk.forEach(function(k){var r=17+Math.sin(S.t*6)*2;cx.fillStyle='#ffc233';cx.beginPath();cx.arc(k.x,k.y,r,0,7);cx.fill();cx.fillStyle='#17243a';cx.font='bold 15px sans-serif';cx.textAlign='center';cx.fillText('★',k.x,k.y+5);cx.fillStyle='#fff';cx.font='bold 12px sans-serif';cx.fillText(SKL[k.k][1],k.x,k.y-24)});
+  var y=S.py,run=y>=G,bob=run?Math.sin(S.t*20)*2:0,lg=run?Math.sin(S.t*20)*5:0;
+  if(!(S.inv>0&&Math.floor(S.t*14)%2)){cx.fillStyle='#4aa3ff';cx.fillRect(82,y-38+bob,32,30);cx.fillRect(86+lg,y-8,8,8);cx.fillRect(102-lg,y-8,8,8);
+    cx.fillStyle='#fff';cx.font='bold 20px sans-serif';cx.textAlign='center';cx.fillText('A',98,y-15+bob);cx.fillRect(106,y-34+bob,4,4)}
+  S.fx.forEach(function(p){cx.fillStyle=p.c;cx.globalAlpha=Math.max(0,p.l*1.6);cx.fillRect(p.x,p.y,5,5)});cx.globalAlpha=1;
+  S.fl.forEach(function(f){cx.globalAlpha=Math.min(1,f.l*1.5);cx.fillStyle='#ffc233';cx.font='bold 16px sans-serif';cx.textAlign='center';cx.fillText(f.t,f.x+20,f.y)});cx.globalAlpha=1;
+  cx.restore();
+  cx.fillStyle='#4aa3ff';cx.fillRect(0,0,W*Math.min(1,S.t/63),4);
+  cx.textAlign='left';cx.fillStyle='#ff6b6b';cx.font='20px sans-serif';cx.fillText('♥'.repeat(Math.max(0,S.lives)),12,30);
+  cx.textAlign='right';cx.fillStyle='#fff';cx.font='bold 15px sans-serif';cx.fillText('Skills '+S.got+'/'+SKL.length,W-12,28);
+  if(S.ban>0){cx.globalAlpha=Math.min(1,S.ban);cx.textAlign='center';cx.fillStyle='#fff';cx.font='bold 24px sans-serif';cx.fillText('Level '+(S.lv+1)+' · '+l.y,W/2,H*.3);cx.font='15px sans-serif';cx.fillText(l.n,W/2,H*.3+26);cx.globalAlpha=1}
+}
+function ov(h){var e=$('#ov');e.innerHTML=h;e.style.display=h?'flex':'none'}
+function start(){size();GOT={};S={run:1,lv:0,t:0,off:0,lives:3,inv:0,sh:0,sp:.9,py:G,vy:0,j:0,held:0,got:0,obs:[],sk:[],fx:[],fl:[],ban:0};$('#unl').innerHTML='';ov('');draw();last=null;cancelAnimationFrame(RAF);RAF=requestAnimationFrame(tick)}
+function end(w){S.run=0;S.held=0;
+  var m=SKL.length,h='<h2>'+(w?'You reached Menoveda.':'Game over')+'</h2><p>'+(w?'You collected '+S.got+' of '+m+' skills. Marketing operations is where I work every day, so let’s talk.':'You collected '+S.got+' of '+m+' skills. Each one is listed under the game and in the resume.')+'</p><div class="row"><button class="btn" id="st">'+(w?'Play again':'Try again')+'</button><a class="btn alt" href="mailto:singh.aman1112000@gmail.com">Email me</a><a class="btn alt" href="#resume">Read the full resume</a></div>';
+  ov(h);$('#st').onclick=start}
+function home(){size();S.lv=0;S.py=G;S.t=0;S.off=0;S.lives=3;S.got=0;draw();
+  ov('<h2>Run through my career</h2><p>Jump over problems. Collect skills. Each one you catch shows what I did with it. It takes about a minute.</p><div class="row"><button class="btn" id="st">Start game</button></div>');$('#st').onclick=start}
+res();home();
+$('#go').onclick=function(){$('.stage').scrollIntoView({block:'nearest'});start()};
+addEventListener('resize',function(){if(!S.run&&!$('#unl').children.length)home()});
+</script>
+</body>
+</html>
